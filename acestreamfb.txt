@@ -58,7 +58,7 @@ https://vtvgolive-ssaimh.vtvdigital.vn/manifest/vietnamtoday/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 1
 #EXTVLCOPT:http-user-agent=dovietsy
-https://pzhgifbkllliv.vcdn.cloud/1796995965_hd/1796995965_hd@720p.m3u8
+https://pzhgifbkllliv.vcdn.cloud/1797161185_hd/1797161185_hd@720p.m3u8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 2
 #EXTVLCOPT:http-user-agent=dovietsy
