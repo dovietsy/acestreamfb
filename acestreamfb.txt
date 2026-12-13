@@ -70,7 +70,7 @@ https://pzhgifbkllliv.vcdn.cloud/1796996035_hd/1796996035_hd@720p.m3u8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 4
 #EXTVLCOPT:http-user-agent=dovietsy
-http://123.16.38.208:8889/proxy_flv.php?url=https://playback.livetl005.com/live/69cf6331585c5992182f4160.flv
+https://pzhgifbkllliv.vcdn.cloud/1796996058_hd/1796996058_hd@720p.m3u8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Gavang 5
 #EXTVLCOPT:http-user-agent=dovietsy
