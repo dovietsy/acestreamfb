@@ -111,6 +111,10 @@ https://pzhgifbkllliv.vcdn.cloud/1797161219_hd/1797161219_hd@720p.m3u8
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 6
 #EXTVLCOPT:http-user-agent=dovietsy
 https://pzhgifbkllliv.vcdn.cloud/1797161185_hd/1797161185_hd@720p.m3u8
+
+#EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 7
+#EXTVLCOPT:http-user-agent=dovietsy
+https://pzhgifbkllliv.vcdn.cloud/1797161272_hd/1797161272_hd@720p.m3u8
 #-*-Xoilacz-*--#
 
 #EXTINF:-1 tvg-id="xl" group-title="💛|Xoi lac" tvg-logo="https://i.imgur.com/54KgQ9b.png",blvROY
