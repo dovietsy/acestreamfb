@@ -90,7 +90,7 @@ http://123.16.38.208:8889/proxy_flv.php?url=https://playback.livetl005.com/live/
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",SutbongTV 9
 #EXTVLCOPT:http-user-agent=dovietsy
-https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796477117-0-0-60e3b07e76fc4d97d0f502d6025c2e53
+https://playback.livetl005.com/live/6a2a59b347bbddd62a8dc4e4.m3u8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",SutbongTV 10
 #EXTVLCOPT:http-user-agent=dovietsy
