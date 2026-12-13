@@ -104,6 +104,9 @@ https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1797090676-0-0-ee4
 #EXTVLCOPT:http-user-agent=dovietsy
 http://123.16.38.208:8889/proxy_flv.php?url=https://playback.livetl005.com/live/69f42e961f739deff81510c0.flv
 
+#EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 5
+#EXTVLCOPT:http-user-agent=dovietsy
+https://pzhgifbkllliv.vcdn.cloud/1797161219_hd/1797161219_hd@720p.m3u8
 
 #-*-Xoilacz-*--#
 
