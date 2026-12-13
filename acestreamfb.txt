@@ -82,7 +82,7 @@ http://123.16.38.208:8889/proxy_flv.php?url=https://playback.livetl005.com/live/
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Gavang 7
 #EXTVLCOPT:http-user-agent=dovietsy
-http://123.16.38.208:8889/proxy_flv.php?url=https://playback.livetl004.com/live/69f42e961f739deff81510c0.flv
+http://123.16.38.208:8889/proxy_flv.php?url=https://playback.livetl004.com/live/6a5df755b89dded67b39b8bc.flv
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Gavang 8
 #EXTVLCOPT:http-user-agent=dovietsy
