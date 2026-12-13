@@ -94,7 +94,7 @@ https://live2.zktsva.app/live/294335.m3u8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",SutbongTV 10
 #EXTVLCOPT:http-user-agent=dovietsy
-https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1797090676-0-0-ee4b82651dbc690261b899aa842c4eec
+https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1797158784-0-0-c13de07473f0fc1787f9b085c91918f8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",SutbongTV 11
 #EXTVLCOPT:http-user-agent=dovietsy
