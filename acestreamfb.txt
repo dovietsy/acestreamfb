@@ -66,7 +66,7 @@ https://pzhgifbkllliv.vcdn.cloud/1796996000_hd/1796996000_hd@720p.m3u8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 3
 #EXTVLCOPT:http-user-agent=dovietsy
-http://123.16.38.208:8889/proxy_flv.php?url=https://playback.livetl005.com/live/69f42e961f739deff81510c0.flv
+https://pzhgifbkllliv.vcdn.cloud/1796996035_hd/1796996035_hd@720p.m3u8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 4
 #EXTVLCOPT:http-user-agent=dovietsy
@@ -102,7 +102,7 @@ https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1797090676-0-0-ee4
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",SutbongTV 12
 #EXTVLCOPT:http-user-agent=dovietsy
-https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796477117-0-0-60e3b07e76fc4d97d0f502d6025c2e53
+http://123.16.38.208:8889/proxy_flv.php?url=https://playback.livetl005.com/live/69f42e961f739deff81510c0.flv
 
 
 #-*-Xoilacz-*--#
