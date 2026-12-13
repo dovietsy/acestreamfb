@@ -58,7 +58,7 @@ https://vtvgolive-ssaimh.vtvdigital.vn/manifest/vietnamtoday/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 1
 #EXTVLCOPT:http-user-agent=dovietsy
-https://pzhgifbkllliv.vcdn.cloud/1797097144_hd/1797097144_hd@720p.m3u8
+https://pzhgifbkllliv.vcdn.cloud/1796995965_hd/1796995965_hd@720p.m3u8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 2
 #EXTVLCOPT:http-user-agent=dovietsy
@@ -74,7 +74,7 @@ http://123.16.38.208:8889/proxy_flv.php?url=https://playback.livetl005.com/live/
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Gavang 5
 #EXTVLCOPT:http-user-agent=dovietsy
-http://123.16.38.208:8889/proxy_flv.php?url=https://playback.livetl004.com/live/6ae3500b1ba0f2f86b29d7a5.flv
+http://123.16.38.208:8889/proxy_flv.php?url=https://playback.livetl004.com/live/69aa9525f5ec459ae275b43f.flv
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Gavang 6
 #EXTVLCOPT:http-user-agent=dovietsy
