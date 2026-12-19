@@ -58,39 +58,39 @@ https://vtvgolive-ssaimh.vtvdigital.vn/manifest/vietnamtoday/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 1
 #EXTVLCOPT:http-user-agent=dovietsy
-https://pzhgifbkllliv.vcdn.cloud/1796995206_hd/1796995206_hd@720p.m3u8
+https://pzhgifbkllliv.vcdn.cloud/1797655238_hd/1797655238_hd@720p.m3u8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 2
 #EXTVLCOPT:http-user-agent=dovietsy
-https://pzhgifbkllliv.vcdn.cloud/1797084571_hd/1797084571_hd@720p.m3u8
+https://pzhgifbkllliv.vcdn.cloud/1797655304_hd/1797655304_hd@720p.m3u8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 3
 #EXTVLCOPT:http-user-agent=dovietsy
-http://222.254.57.114:8889/proxy_flv.php?url=https://playback.livetl005.com/live/69f42e961f739deff81510c0.flv
+https://pzhgifbkllliv.vcdn.cloud/1797655322_hd/1797655322_hd@720p.m3u8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 4
 #EXTVLCOPT:http-user-agent=dovietsy
-http://222.254.57.114:8889/proxy_flv.php?url=https://playback.livetl005.com/live/69cf6331585c5992182f4160.flv
+https://pzhgifbkllliv.vcdn.cloud/1797655338_hd/1797655338_hd@720p.m3u8
 
-#EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Gavang 5
+#EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 5
 #EXTVLCOPT:http-user-agent=dovietsy
-http://222.254.57.114:8889/proxy_flv.php?url=https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.flv
+https://pzhgifbkllliv.vcdn.cloud/1797655396_hd/1797655396_hd@720p.m3u8
 
-#EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Gavang 6
+#EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 6
 #EXTVLCOPT:http-user-agent=dovietsy
-http://222.254.57.114:8889/proxy_flv.php?url=https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.flv
+https://pzhgifbkllliv.vcdn.cloud/1797655423_hd/1797655423_hd@720p.m3u8
 
-#EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Gavang 7
+#EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 7
 #EXTVLCOPT:http-user-agent=dovietsy
-http://222.254.57.114:8889/proxy_flv.php?url=https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.flv
+https://pzhgifbkllliv.vcdn.cloud/1797655442_hd/1797655442_hd@720p.m3u8
 
-#EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Gavang 8
+#EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 8
 #EXTVLCOPT:http-user-agent=dovietsy
-http://222.254.57.114:8889/proxy_flv.php?url=https://playback.livetl005.com/live/6a2a59b347bbddd62a8dc4e4.flv
+https://pzhgifbkllliv.vcdn.cloud/1797541914_hd/1797541914_hd@720p.m3u8
 
-#EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",SutbongTV 9
+#EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",Giovang 9
 #EXTVLCOPT:http-user-agent=dovietsy
-https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796477117-0-0-60e3b07e76fc4d97d0f502d6025c2e53
+https://pzhgifbkllliv.vcdn.cloud/1797655454_hd/1797655454_hd@720p.m3u8
 
 #EXTINF:-1 tvg-id="gv" group-title="💛|Giovang" tvg-logo="https://giovangtv.now/wp-content/uploads/2025/06/thumbnail-giovang",SutbongTV 10
 #EXTVLCOPT:http-user-agent=dovietsy
