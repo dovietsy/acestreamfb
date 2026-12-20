@@ -152,7 +152,7 @@ http://222.254.57.114:8889/proxy_flv.php?url=https://live200.kravonstreamdeliver
 #EXTVLCOPT:http-user-agent=dovietsy
 http://222.254.57.114:8889/proxy_flv.php?url=https://live200.kravonstreamdelivery.com/live/channel24.flv
 
-#EXTINF:-1 tvg-id="xl" group-title="💛|Xoi lac" tvg-logo="https://i.imgur.com/54KgQ9b.png",blv25
+#EXTINF:-1 tvg-id="xl" group-title="💛|Xoi lac" tvg-logo="https://i.imgur.com/54KgQ9b.png",blvALAN
 #EXTVLCOPT:http-user-agent=dovietsy
 http://222.254.57.114:8889/proxy_flv.php?url=https://live200.kravonstreamdelivery.com/live/channel25.flv
 
@@ -168,7 +168,7 @@ http://222.254.57.114:8889/proxy_flv.php?url=https://live200.kravonstreamdeliver
 #EXTVLCOPT:http-user-agent=dovietsy
 http://222.254.57.114:8889/proxy_flv.php?url=https://live200.kravonstreamdelivery.com/live/channel28.flv
 
-#EXTINF:-1 tvg-id="xl" group-title="💛|Xoi lac" tvg-logo="https://i.imgur.com/54KgQ9b.png",blv29
+#EXTINF:-1 tvg-id="xl" group-title="💛|Xoi lac" tvg-logo="https://i.imgur.com/54KgQ9b.png",blvTOMMY
 #EXTVLCOPT:http-user-agent=dovietsy
 http://222.254.57.114:8889/proxy_flv.php?url=https://live200.kravonstreamdelivery.com/live/channel29.flv
 
